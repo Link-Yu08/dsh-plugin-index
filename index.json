@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Link-Yu08 DSH Plugins",
+    "zh": "Link-Yu08 的 DSH 插件"
+  },
+  "description": {
+    "en": "Personal DSH plugin index maintained by Link-Yu08.",
+    "zh": "Link-Yu08 维护的个人 DSH 插件索引。"
+  },
+  "plugins": []
+}
